@@ -54,6 +54,9 @@ brew "htop"
 brew "ncdu"
 brew "mc"
 brew "ranger"
+# wl-copy/wl-paste - needed for ranger's "yn" (yank name) etc. to reach the
+# system clipboard under Wayland
+brew "wl-clipboard"
 brew "opencode"
 
 # --- backup (host only - see backup/gdrive-backup.sh and MIGRATION.md) ---
