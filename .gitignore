@@ -29,3 +29,11 @@ backup/gdrive-filter.txt.md5
 .*.sw[po]
 *.sw[po]
 *~
+
+# uv-managed Python interpreter shims - unlike .local/bin/prek (tracked),
+# these embed the exact interpreter version in their target path (e.g.
+# cpython-3.14-...), so committing them would pin/stale-ify the version;
+# `uv python install` regenerates them locally as needed.
+.local/bin/python
+.local/bin/python3
+.local/bin/python3.*
